@@ -1,3 +1,1 @@
-### 汇编
-
-- [x] This is a complete item
+放错位置，移除信息
