@@ -3,8 +3,6 @@
 学习前人的知识的基础上，自己做的一个总结，记录成长的旅程。
 ### JavaScript
 [1](https://github.com/wanshanhu79/Study/wiki/JavaScript-note-1)
-### iOS
- [卡顿检测](https://github.com/wanshanhu79/Study/wiki/%E5%8D%A1%E9%A1%BF%E6%A3%80%E6%B5%8B)
 ## 记录
 记录遇到的问题，以及解决方案，方便回想。与笔记不太好区分，有问题引发的放在这里。
 
