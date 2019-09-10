@@ -31,8 +31,11 @@
 
 ### 架构
 - [x] [阮一峰老师的《软件架构入门》](http://www.ruanyifeng.com/blog/2016/09/software-architecture.html)
-
 - [x] [中间者架构](https://github.com/casatwy/CTMediator)
+
+### 逆向
+
+[**iWeChat**](https://github.com/lefex/iWeChat/blob/master/README.md)
 
 
 
