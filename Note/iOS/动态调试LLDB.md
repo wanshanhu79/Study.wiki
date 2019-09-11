@@ -198,3 +198,36 @@ command alias poc expression -l objc -O --
 command alias flush expression -l objc -- (void)[CATransaction flush]
 ```
 
+### 五、LLDB其它用法
+
+#### 创建全新的方法和类
+
+```
+po
+Enter expressions, then terminate with an empty line to evaluate:
+1 class $BreakpointUtils {
+2     static var $counter = 0
+3 }
+4 func $increaseCounter() {
+5     $BreakpointUtils.$counter += 1
+6     print("Times I've hit this breakpoint: \($BreakpointUtils.$counter)")
+7 }
+```
+
+*使用美元符号表示这些属性和方法属于lldb，而不是实际代码。*
+
+lldb插件[chisel](https://github.com/facebook/chisel)
+
+#### `v`避免`po`动态
+
+```
+v myProperty
+(Int) myProperty = 1
+```
+
+
+
+
+
+[Swift的高级技巧 - 动态注入和更改代码](https://www.jianshu.com/p/281a2f61937e)
+
